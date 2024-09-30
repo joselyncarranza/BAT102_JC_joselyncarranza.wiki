@@ -8,4 +8,4 @@ I followed Protocol #3 for Data Collection 2 Data Update which involved stating 
 
 # Results and Notes
 
-This data collection went smoothly as 80% of my sources were available at their currently listed link. Some pages took longer than others to load so patience was of the essence to accurately determine whether the page was still available or not.
+This data collection went smoothly as 80% of my sources were available at their currently listed link. Some pages took longer than others to load so patience was essential to accurately determine whether the page was still available or not.
